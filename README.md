@@ -166,6 +166,14 @@ Compare retrieval strategies on any custom PDF:
 python -m src.evaluate --compare --pdf path/to/your_document.pdf --top-k 4 --output evaluation_report.json
 ```
 
+Render either comparison report as a standalone SVG with the Python standard library:
+
+```bash
+python scripts/plot_benchmarks.py --input evaluation_report.json --output benchmark_comparison.svg
+```
+
+The public report charts rank-1 hits. The custom PDF report charts page hits, which its evaluator records instead.
+
 ### Automated Tests, Lint & End-to-End Pipeline Check
 
 Run the automated test suite:
